@@ -1,2 +1,0 @@
-- [Arquitetura do Projeto](https://github.com/wodsonluiz/ProjectCleanArch/wiki/Arquitertura-do-projeto)
-- [Run Docker](https://github.com/wodsonluiz/ProjectCleanArch/wiki/Run-Docker)
